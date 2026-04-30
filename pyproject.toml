@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wechat-llm-personal-assistant"
+version = "0.1.0"
+description = "A minimal Python WeChat iLink personal assistant with LLM replies."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "qrcode[pil]>=8.0",
+]
+
+[project.scripts]
+wechat-llm-bot = "wechat_llm_bot.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

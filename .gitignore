@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.ai/
+AGENTS.md
+.coverage
+build/
+dist/
+*.egg-info/
+.mypy_cache/
+.pytest_cache/
+logs/
+test.py
+
+# Local bot state can contain credentials.
+.wechat-llm-bot/
